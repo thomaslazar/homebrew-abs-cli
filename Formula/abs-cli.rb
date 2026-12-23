@@ -1,26 +1,26 @@
 class AbsCli < Formula
   desc "Command-line interface for Audiobookshelf"
   homepage "https://github.com/thomaslazar/abs-cli"
-  version "1.2.5"
+  version "1.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/thomaslazar/abs-cli/releases/download/v1.2.5/abs-cli-osx-arm64"
-      sha256 "8eb00c4a682536947ea566fd64a5a1e48e44ff97041412840e79ae94bf611902"
+      url "https://github.com/thomaslazar/abs-cli/releases/download/v1.3.0/abs-cli-osx-arm64"
+      sha256 "7af41c6b645b5c559406ff1190811f2de6ed4534eca5b63bcb9ffdf1253454c2"
     else
-      url "https://github.com/thomaslazar/abs-cli/releases/download/v1.2.5/abs-cli-osx-x64"
-      sha256 "7494a877b0e72ef009fdf63c599692161f531495abfe547e11ee798b2db3975d"
+      url "https://github.com/thomaslazar/abs-cli/releases/download/v1.3.0/abs-cli-osx-x64"
+      sha256 "fc19fdf99898645bff3957804719d227265c6ab54ae74a88bd141480edb05dcc"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/thomaslazar/abs-cli/releases/download/v1.2.5/abs-cli-linux-arm64"
-      sha256 "62812eeb1a2e05fe5109bbecd2bafc39da6a143afe1d1b5ecf636546c683ed18"
+      url "https://github.com/thomaslazar/abs-cli/releases/download/v1.3.0/abs-cli-linux-arm64"
+      sha256 "6c0eb38fe784551957741e65531c969206102b4b5e9567d5a6f5946411df0be4"
     else
-      url "https://github.com/thomaslazar/abs-cli/releases/download/v1.2.5/abs-cli-linux-x64"
-      sha256 "9f8d11e237feac893889d0a1f022e8a819c698871efda3496d802c488de1a31a"
+      url "https://github.com/thomaslazar/abs-cli/releases/download/v1.3.0/abs-cli-linux-x64"
+      sha256 "ae4ae108f6c2a570e16f8c7d004a8dd0426f26b80465564112e2d8a467a0830f"
     end
   end
 
